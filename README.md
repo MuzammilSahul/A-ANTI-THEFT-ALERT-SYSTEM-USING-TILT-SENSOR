@@ -51,10 +51,36 @@ The board is programmable using the Arduino IDE (Integrated Development Environm
 
 •	Save the Circuit: Click "Save" to keep your circuit design and code for future use.
 
+
 ## PROGRAM
+```
+int ledPin=13;
+int inPin=7;
+void setup()
+{
+ Serial.begin(9600);
+  pinMode(ledPin,OUTPUT);
+  pinMode(inPin,INPUT);
+}
+void loop()
+{
+  int val=digitalRead(inPin);
+  if(val==0)
+  {
+    digitalWrite(ledPin,HIGH);
+  }
+  else
+  {
+    digitalWrite(ledPin,LOW);
+  }
+}
+```
 ## OUTPUT
+<img width="753" height="431" alt="image" src="https://github.com/user-attachments/assets/73cea2d5-b7b4-4ea0-b7e1-382a9452d4cc" />
 
 
 ## Result: 
 Thus measure the Tilt Sensor using SW200D with Arduino UNO Board/ESP-32 using Tinker CAD has been Verified Successfully.
+
+
 
